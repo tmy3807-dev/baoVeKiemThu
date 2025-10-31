@@ -17,8 +17,8 @@ class SanPhamServiceTest {
     }
 
     @Test
-    public void testAddTuongDuong_HopLe20(){
-        sanPhamService.addSP(new SanPham("1", "Ten", 2024, 30f, 20, "the loai"));
+    public void testAddTuongDuong_HopLe3(){
+        sanPhamService.addSP(new SanPham("1", "Ten", 2024, 30f, 3, "the loai"));
         assertEquals(1,sanPhamService.getAllList().size());
     }
 
@@ -29,21 +29,24 @@ class SanPhamServiceTest {
     }
 
     @Test
-    public void testAddTuongDuong_HopLe73(){
-        sanPhamService.addSP(new SanPham("1", "Ten", 2024, 30f, 73, "the loai"));
+    public void testAddTuongDuong_HopLe7(){
+        sanPhamService.addSP(new SanPham("1", "Ten", 2024, 30f, 7, "the loai"));
         assertEquals(1,sanPhamService.getAllList().size());
     }
-
-    @Test
-    public void testAddTuongDuong_HopLe6(){
-        sanPhamService.addSP(new SanPham("1", "Ten", 2024, 30f, 6, "the loai"));
-        assertEquals(1,sanPhamService.getAllList().size());
-    }
-
+//git add .
+//git commit -m "submit"
+//git push origin main
 
     @Test
     public void testAddTuongDuong_HopLe10(){
         sanPhamService.addSP(new SanPham("1", "Ten", 2024, 30f, 10, "the loai"));
+        assertEquals(1,sanPhamService.getAllList().size());
+    }
+
+
+    @Test
+    public void testAddTuongDuong_HopLe16(){
+        sanPhamService.addSP(new SanPham("1", "Ten", 2024, 30f, 16, "the loai"));
         assertEquals(1,sanPhamService.getAllList().size());
     }
 
